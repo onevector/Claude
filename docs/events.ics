@@ -8,299 +8,39 @@ X-WR-CALNAME:SGV & Inland Empire Chamber Events
 X-WR-TIMEZONE:America/Los_Angeles
 BEGIN:VEVENT
 SUMMARY:Ontario City Council
-DTSTART;TZID=America/Los_Angeles:20261103T183000
-DTEND;TZID=America/Los_Angeles:20261103T200000
-DTSTAMP:20261130T215418Z
-UID:9269fb07d199982380ca9cab896e2a943ea7ae4b@chamber-events-harvester
+DTSTART;TZID=America/Los_Angeles:20261201T183000
+DTEND;TZID=America/Los_Angeles:20261201T200000
+DTSTAMP:20261202T062906Z
+UID:b0fba7e47ed1e29995f8704e2140b8d9b9167629@chamber-events-harvester
 CATEGORIES:Ontario Chamber of Commerce (ChamberMaster)
 DESCRIPTION:Organized by: Ontario Chamber of Commerce (ChamberMaster)
 LOCATION:City Council Chamber 303 East B Street Ontario\, CA United States
 ORGANIZER;CN="Ontario Chamber of Commerce (ChamberMaster)":mailto:noreply@
  chamber-events-harvester.invalid
 URL:https://ontarioca.chambermaster.com/events/details/ontario-city-counci
- l-11-03-2026-5392
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Good Morning Ontario
-DTSTART;TZID=America/Los_Angeles:20261104T073000
-DTEND;TZID=America/Los_Angeles:20261104T090000
-DTSTAMP:20261130T215418Z
-UID:b2c41645730351f106df44365e0f07bef15ed328@chamber-events-harvester
-CATEGORIES:Ontario Chamber of Commerce (ChamberMaster)
-DESCRIPTION:Organized by: Ontario Chamber of Commerce (ChamberMaster)
-LOCATION:Inland Atrium-Conference room 3200 Inland Empire Ontario\, CA. 91
- 764
-ORGANIZER;CN="Ontario Chamber of Commerce (ChamberMaster)":mailto:noreply@
- chamber-events-harvester.invalid
-URL:https://ontarioca.chambermaster.com/events/details/good-morning-ontari
- o-5980
+ l-12-01-2026-5393
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ambassador Committee Meeting
-DTSTART;TZID=America/Los_Angeles:20261104T080000
-DTEND;TZID=America/Los_Angeles:20261104T090000
-DTSTAMP:20261130T215418Z
-UID:da6bdb9729e3d86954ef6d61adf099de03e61d11@chamber-events-harvester
+DTSTART;TZID=America/Los_Angeles:20261202T080000
+DTEND;TZID=America/Los_Angeles:20261202T090000
+DTSTAMP:20261202T062906Z
+UID:bb9e48ea4e34cdce3b77eef207d5f3d2229b8c74@chamber-events-harvester
 CATEGORIES:Monrovia Chamber of Commerce
 DESCRIPTION:Organized by: Monrovia Chamber of Commerce
 LOCATION:Chamber Office 620 S. Myrtle Ave. Monrovia\, CA 91016
 ORGANIZER;CN="Monrovia Chamber of Commerce":mailto:noreply@chamber-events-
  harvester.invalid
 URL:https://www.monroviacc.com/events/details/ambassador-committee-meeting
- -11-04-2026-3308
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ribbon Cutting-Prestige Medical Clinic URGENT CARE
-DTSTART;TZID=America/Los_Angeles:20261104T113000
-DTEND;TZID=America/Los_Angeles:20261104T123000
-DTSTAMP:20261130T215418Z
-UID:41b25cc3f8fac1d4157d61529d9dfddf41b1e185@chamber-events-harvester
-CATEGORIES:Ontario Chamber of Commerce (ChamberMaster)
-DESCRIPTION:Organized by: Ontario Chamber of Commerce (ChamberMaster)
-LOCATION:Prestige Medical Clinic URGENT CARE 2219 S. Mountain Ave. Ontario
- \, CA Wednesday\, November 4\, 2026 11:30 AM
-ORGANIZER;CN="Ontario Chamber of Commerce (ChamberMaster)":mailto:noreply@
- chamber-events-harvester.invalid
-URL:https://ontarioca.chambermaster.com/events/details/ribbon-cutting-pres
- tige-medical-clinic-urgent-care-5983
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Coffee Social-Divas in Power
-DTSTART;TZID=America/Los_Angeles:20261105T083000
-DTEND;TZID=America/Los_Angeles:20261105T100000
-DTSTAMP:20261130T215418Z
-UID:50b172515909f3232a316e166220e126f2d9fa9a@chamber-events-harvester
-CATEGORIES:Monrovia Chamber of Commerce
-DESCRIPTION:Organized by: Monrovia Chamber of Commerce
-LOCATION:Divas in Power 122 E. Walnut Ave. #C Monrovia\, CA 91016
-ORGANIZER;CN="Monrovia Chamber of Commerce":mailto:noreply@chamber-events-
- harvester.invalid
-URL:https://www.monroviacc.com/events/details/coffee-social-divas-in-power
- -3335
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Grand Opening-Homelegend
-DTSTART;TZID=America/Los_Angeles:20261105T113000
-DTEND;TZID=America/Los_Angeles:20261105T123000
-DTSTAMP:20261130T215418Z
-UID:2a7b5a1d19beb0669c77856d1bc5bde5c255c6d6@chamber-events-harvester
-CATEGORIES:Ontario Chamber of Commerce (ChamberMaster)
-DESCRIPTION:Organized by: Ontario Chamber of Commerce (ChamberMaster)
-LOCATION:Homelegend 2539 Philadelphia St. Ontario\, CA Thursday\, November
-  5\, 2026 11:30AM
-ORGANIZER;CN="Ontario Chamber of Commerce (ChamberMaster)":mailto:noreply@
- chamber-events-harvester.invalid
-URL:https://ontarioca.chambermaster.com/events/details/grand-opening-homel
- egend-5981
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Multi-Chamber Evening Mixer-Azusa Eagles Club
-DTSTART;TZID=America/Los_Angeles:20261105T173000
-DTEND;TZID=America/Los_Angeles:20261105T193000
-DTSTAMP:20261130T215418Z
-UID:dfe006e21c87d14a0ccdc41939cc2b9991854bc4@chamber-events-harvester
-CATEGORIES:Monrovia Chamber of Commerce
-DESCRIPTION:Organized by: Monrovia Chamber of Commerce
-LOCATION:Azusa Eagles Club 1603 San Gabriel Canyon Rd. Azusa\, CA 91702
-ORGANIZER;CN="Monrovia Chamber of Commerce":mailto:noreply@chamber-events-
- harvester.invalid
-URL:https://www.monroviacc.com/events/details/multi-chamber-evening-mixer-
- azusa-eagles-club-4023
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Chamber Ribbon Cutting-Peppertree Technology Solutions
-DTSTART;TZID=America/Los_Angeles:20261109T163000
-DTEND;TZID=America/Los_Angeles:20261109T173000
-DTSTAMP:20261130T215418Z
-UID:377c39de76125dfe9da968d3b2cd72d6e1b2d0a2@chamber-events-harvester
-CATEGORIES:Monrovia Chamber of Commerce
-DESCRIPTION:Organized by: Monrovia Chamber of Commerce
-LOCATION:Monrovia Chamber Office 620 S. Myrtle Ave. Monrovia\, CA 91016
-ORGANIZER;CN="Monrovia Chamber of Commerce":mailto:noreply@chamber-events-
- harvester.invalid
-URL:https://www.monroviacc.com/events/details/chamber-ribbon-cutting-peppe
- rtree-technology-solutions-4027
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Government Affairs Meeting
-DTSTART;TZID=America/Los_Angeles:20261110T080000
-DTEND;TZID=America/Los_Angeles:20261110T090000
-DTSTAMP:20261130T215418Z
-UID:450a273711b609f0d44d359fbca3e3ac19dfd087@chamber-events-harvester
-CATEGORIES:Monrovia Chamber of Commerce
-DESCRIPTION:Organized by: Monrovia Chamber of Commerce
-LOCATION:Chamber Office and/or Zoom
-ORGANIZER;CN="Monrovia Chamber of Commerce":mailto:noreply@chamber-events-
- harvester.invalid
-URL:https://www.monroviacc.com/events/details/government-affairs-meeting-1
- 1-10-2026-2693
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ribbon Cutting- Inland Christian Home
-DTSTART;TZID=America/Los_Angeles:20261112T130000
-DTEND;TZID=America/Los_Angeles:20261112T133000
-DTSTAMP:20261130T215418Z
-UID:cdee0b129449b4762325b23dcc72c4aa277b6ad9@chamber-events-harvester
-CATEGORIES:Ontario Chamber of Commerce (ChamberMaster)
-DESCRIPTION:Organized by: Ontario Chamber of Commerce (ChamberMaster)
-LOCATION:Inland Christian Home 1950 S. Mountain Ave. Ontario\, CA Thursday
- \, November 12\, 2026 1:00PM
-ORGANIZER;CN="Ontario Chamber of Commerce (ChamberMaster)":mailto:noreply@
- chamber-events-harvester.invalid
-URL:https://ontarioca.chambermaster.com/events/details/ribbon-cutting-inla
- nd-christian-home-5982
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Multi-Chamber Evening Mixer & Toy Drive-Casa Moreno Covina
-DTSTART;TZID=America/Los_Angeles:20261112T170000
-DTEND;TZID=America/Los_Angeles:20261112T200000
-DTSTAMP:20261130T215418Z
-UID:f2f28da32537b25d1bed2adfb71389450cf10632@chamber-events-harvester
-CATEGORIES:Monrovia Chamber of Commerce
-DESCRIPTION:Organized by: Monrovia Chamber of Commerce
-LOCATION:Casa Moreno 223 N. Citrus Ave Covina\, CA 91723
-ORGANIZER;CN="Monrovia Chamber of Commerce":mailto:noreply@chamber-events-
- harvester.invalid
-URL:https://www.monroviacc.com/events/details/multi-chamber-evening-mixer-
- toy-drive-casa-moreno-covina-4025
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Executive Board Meeting
-DTSTART;TZID=America/Los_Angeles:20261116T160000
-DTEND;TZID=America/Los_Angeles:20261116T163000
-DTSTAMP:20261130T215418Z
-UID:cf0e54857de0e0d00beb09b90c0bef610be0ede3@chamber-events-harvester
-CATEGORIES:Monrovia Chamber of Commerce
-DESCRIPTION:Organized by: Monrovia Chamber of Commerce
-LOCATION:Zoom
-ORGANIZER;CN="Monrovia Chamber of Commerce":mailto:noreply@chamber-events-
- harvester.invalid
-URL:https://www.monroviacc.com/events/details/executive-board-meeting-11-1
- 6-2026-3478
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Grand Opening- Mathnasium
-DTSTART;TZID=America/Los_Angeles:20261117T113000
-DTEND;TZID=America/Los_Angeles:20261117T123000
-DTSTAMP:20261130T215418Z
-UID:d6a769473ddf7cca414d188c29a8028674ddb7c8@chamber-events-harvester
-CATEGORIES:Ontario Chamber of Commerce (ChamberMaster)
-DESCRIPTION:Organized by: Ontario Chamber of Commerce (ChamberMaster)
-LOCATION:Mathnasium 3045 S. Archibald #B Ontario\, CA Tuesday\, November 1
- 7\, 2026
-ORGANIZER;CN="Ontario Chamber of Commerce (ChamberMaster)":mailto:noreply@
- chamber-events-harvester.invalid
-URL:https://ontarioca.chambermaster.com/events/details/grand-opening-mathn
- asium-5987
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Board of Directors Monthly Meeting
-DTSTART;TZID=America/Los_Angeles:20261118T120000
-DTEND;TZID=America/Los_Angeles:20261118T133000
-DTSTAMP:20261130T215418Z
-UID:105d079fac4b184b6290f015858ac0b65c1a29f6@chamber-events-harvester
-CATEGORIES:Monrovia Chamber of Commerce
-DESCRIPTION:Organized by: Monrovia Chamber of Commerce
-LOCATION:Monrovia Chamber Office 620 S. Myrtle Ave.\, Monrovia\, CA 91016
-ORGANIZER;CN="Monrovia Chamber of Commerce":mailto:noreply@chamber-events-
- harvester.invalid
-URL:https://www.monroviacc.com/events/details/board-of-directors-monthly-m
- eeting-11-25-2026-3320
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Joint Chamber Ribbon Cutting & 70th Anniversary Celebration-Post A
- larm
-DTSTART;TZID=America/Los_Angeles:20261118T153000
-DTEND;TZID=America/Los_Angeles:20261118T173000
-DTSTAMP:20261130T215418Z
-UID:15888bd4b09c85f29d2491cfedebe808d2ef0dcb@chamber-events-harvester
-CATEGORIES:Monrovia Chamber of Commerce
-DESCRIPTION:Organized by: Monrovia Chamber of Commerce
-LOCATION:Post Alarm 47 E. St. Joseph St. Arcadia\, CA
-ORGANIZER;CN="Monrovia Chamber of Commerce":mailto:noreply@chamber-events-
- harvester.invalid
-URL:https://www.monroviacc.com/events/details/joint-chamber-ribbon-cutting
- -70th-anniversary-celebration-post-alarm-4026
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ribbon Cutting-Moments Desserts & Cafe
-DTSTART;TZID=America/Los_Angeles:20261119T113000
-DTEND;TZID=America/Los_Angeles:20261119T123000
-DTSTAMP:20261130T215418Z
-UID:23459a42f2c8239b4a2a78dc7dc6f3ec3a84218b@chamber-events-harvester
-CATEGORIES:Ontario Chamber of Commerce (ChamberMaster)
-DESCRIPTION:Organized by: Ontario Chamber of Commerce (ChamberMaster)
-ORGANIZER;CN="Ontario Chamber of Commerce (ChamberMaster)":mailto:noreply@
- chamber-events-harvester.invalid
-URL:https://ontarioca.chambermaster.com/events/details/ribbon-cutting-mome
- nts-desserts-cafe-5984
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Thankful & Grateful & Christmas Tree Lighting
-DTSTART;TZID=America/Los_Angeles:20261119T170000
-DTEND;TZID=America/Los_Angeles:20261119T200000
-DTSTAMP:20261130T215418Z
-UID:e9e609758f2c162dddad9b3a13260998f7e5bac7@chamber-events-harvester
-CATEGORIES:Monrovia Chamber of Commerce
-DESCRIPTION:Organized by: Monrovia Chamber of Commerce
-LOCATION:Monrovia Library Park 321 S. Myrtle Ave Monrovia\, CA 91016
-ORGANIZER;CN="Monrovia Chamber of Commerce":mailto:noreply@chamber-events-
- harvester.invalid
-URL:https://www.monroviacc.com/events/details/thankful-grateful-christmas-
- tree-lighting-4004
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:60th Annual Community Prayer Breakfast
-DTSTART;TZID=America/Los_Angeles:20261120T080000
-DTEND;TZID=America/Los_Angeles:20261120T100000
-DTSTAMP:20261130T215418Z
-UID:0d46b4918c5592297aea8f7bddaafefbcef9caec@chamber-events-harvester
-CATEGORIES:Monrovia Chamber of Commerce
-DESCRIPTION:Organized by: Monrovia Chamber of Commerce
-LOCATION:Doubletree by Hilton Monrovia 924 W. Huntington Dr. Monrovia\, CA
-  91016
-ORGANIZER;CN="Monrovia Chamber of Commerce":mailto:noreply@chamber-events-
- harvester.invalid
-URL:https://www.monroviacc.com/events/details/60th-annual-community-prayer
- -breakfast-3733
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Board Meeting
-DTSTART;TZID=America/Los_Angeles:20261125T160000
-DTEND;TZID=America/Los_Angeles:20261125T170000
-DTSTAMP:20261130T215418Z
-UID:7ec7fddf63f8e1b0084084d147bda707fa924ea4@chamber-events-harvester
-CATEGORIES:Ontario Chamber of Commerce (ChamberMaster)
-DESCRIPTION:Organized by: Ontario Chamber of Commerce (ChamberMaster)
-LOCATION:Greater Ontario Business Council 3200 Inland Empire Blvd #130 Ont
- ario\, CA. 91764
-ORGANIZER;CN="Ontario Chamber of Commerce (ChamberMaster)":mailto:noreply@
- chamber-events-harvester.invalid
-URL:https://ontarioca.chambermaster.com/events/details/board-meeting-11-25
- -2026-5519
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Small Business Saturday in Old Town
-DTSTART;TZID=America/Los_Angeles:20261128T110000
-DTEND;TZID=America/Los_Angeles:20261128T160000
-DTSTAMP:20261130T215418Z
-UID:6c638acc5fa02a7c554747f082a34160257d31a4@chamber-events-harvester
-CATEGORIES:Monrovia Chamber of Commerce
-DESCRIPTION:Organized by: Monrovia Chamber of Commerce
-LOCATION:Corner of Myrtle Ave. and Lemon Ave. Old Town Monrovia\, CA 91016
-  Myrtle Ave. Monrovia CA 91016
-ORGANIZER;CN="Monrovia Chamber of Commerce":mailto:noreply@chamber-events-
- harvester.invalid
-URL:https://www.monroviacc.com/events/details/small-business-saturday-in-o
- ld-town-4010
+ -12-02-2026-3309
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mission Matters & Excite Capital Alternative Investing Roundtable 
  Dinner
-DTSTART;TZID=America/Los_Angeles:20261201T160000
-DTEND;TZID=America/Los_Angeles:20261201T190000
-DTSTAMP:20261130T215418Z
-UID:ffa51eac26d8dd1b9c8e27551eec4a73769ac1b4@chamber-events-harvester
+DTSTART;TZID=America/Los_Angeles:20261202T160000
+DTEND;TZID=America/Los_Angeles:20261202T190000
+DTSTAMP:20261202T062906Z
+UID:667c535fee1df30decda609c41f5a3b632f53e22@chamber-events-harvester
 CATEGORIES:Mission Matters
 DESCRIPTION:Organized by: Mission Matters Calendar
 LOCATION:Miami\, FL - Miami\, Florida
@@ -313,7 +53,7 @@ SUMMARY:Mission Matters & Excite Capital Alternative Investing Roundtable
  Dinner
 DTSTART;TZID=America/Los_Angeles:20261202T160000
 DTEND;TZID=America/Los_Angeles:20261202T190000
-DTSTAMP:20261130T215418Z
+DTSTAMP:20261202T062906Z
 UID:667c535fee1df30decda609c41f5a3b632f53e22@chamber-events-harvester
 CATEGORIES:Mission Matters
 DESCRIPTION:Organized by: Mission Matters Calendar
@@ -326,7 +66,7 @@ BEGIN:VEVENT
 SUMMARY:CHEERS TO THE YEAR
 DTSTART;TZID=America/Los_Angeles:20261202T173000
 DTEND;TZID=America/Los_Angeles:20261202T200000
-DTSTAMP:20261130T215418Z
+DTSTAMP:20261202T062906Z
 UID:cc7d94b5f67670f699a3bd38006e32723e00326a@chamber-events-harvester
 CATEGORIES:Inland Empire Chamber of Commerce
 DESCRIPTION:Organized by: Inland Empire Chamber of Commerce
@@ -336,10 +76,79 @@ ORGANIZER;CN="Inland Empire Chamber of Commerce":mailto:noreply@chamber-ev
 URL:https://iercc.glueup.com/event/197210
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Coffee Social-Courtyard by Marriott
+DTSTART;TZID=America/Los_Angeles:20261203T083000
+DTEND;TZID=America/Los_Angeles:20261203T100000
+DTSTAMP:20261202T062906Z
+UID:781a7c5d0b24aabe1a5d3539f2d4aec35899a355@chamber-events-harvester
+CATEGORIES:Monrovia Chamber of Commerce
+DESCRIPTION:Organized by: Monrovia Chamber of Commerce
+LOCATION:Courtyard by Marriott 700 W. Huntington Drive Monrovia\, CA 91016
+ORGANIZER;CN="Monrovia Chamber of Commerce":mailto:noreply@chamber-events-
+ harvester.invalid
+URL:https://www.monroviacc.com/events/details/coffee-social-courtyard-by-m
+ arriott-12-03-2026-3336
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Monrovia Old Town Holiday Parade
+DTSTART;TZID=America/Los_Angeles:20261203T190000
+DTEND;TZID=America/Los_Angeles:20261203T213000
+DTSTAMP:20261202T062906Z
+UID:25ef81dc64a8523646cb2543c47512556d0f8ee3@chamber-events-harvester
+CATEGORIES:Monrovia Chamber of Commerce
+DESCRIPTION:Organized by: Monrovia Chamber of Commerce
+LOCATION:Old Town Monrovia Parade Myrtle Ave
+ORGANIZER;CN="Monrovia Chamber of Commerce":mailto:noreply@chamber-events-
+ harvester.invalid
+URL:https://www.monroviacc.com/events/details/monrovia-old-town-holiday-pa
+ rade-4011
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chamber Ribbon Cutting-Rooted Psychiatry & Wellness
+DTSTART;TZID=America/Los_Angeles:20261207T163000
+DTEND;TZID=America/Los_Angeles:20261207T173000
+DTSTAMP:20261202T062906Z
+UID:0875f8432e2b13a0f84b2724cd0df2851149ebaf@chamber-events-harvester
+CATEGORIES:Monrovia Chamber of Commerce
+DESCRIPTION:Organized by: Monrovia Chamber of Commerce
+LOCATION:Rooted Psychiatry & Wellness 517 S. Ivy Ave. Monrovia\, CA 91016
+ORGANIZER;CN="Monrovia Chamber of Commerce":mailto:noreply@chamber-events-
+ harvester.invalid
+URL:https://www.monroviacc.com/events/details/chamber-ribbon-cutting-roote
+ d-psychiatry-wellness-4024
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Government Affairs Meeting
+DTSTART;TZID=America/Los_Angeles:20261208T080000
+DTEND;TZID=America/Los_Angeles:20261208T090000
+DTSTAMP:20261202T062906Z
+UID:66b648de9a18796436fc7c2a8f103ebf0c354649@chamber-events-harvester
+CATEGORIES:Monrovia Chamber of Commerce
+DESCRIPTION:Organized by: Monrovia Chamber of Commerce
+LOCATION:Chamber Office and/or Zoom
+ORGANIZER;CN="Monrovia Chamber of Commerce":mailto:noreply@chamber-events-
+ harvester.invalid
+URL:https://www.monroviacc.com/events/details/government-affairs-meeting-1
+ 2-08-2026-2694
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ribbon Cutting- Healing Hands & Five-Year Anniversary!
+DTSTART;TZID=America/Los_Angeles:20261208T130000
+DTEND;TZID=America/Los_Angeles:20261208T140000
+DTSTAMP:20261202T062906Z
+UID:93617b26051e263abe3a38f1808082049135e1af@chamber-events-harvester
+CATEGORIES:Ontario Chamber of Commerce (ChamberMaster)
+DESCRIPTION:Organized by: Ontario Chamber of Commerce (ChamberMaster)
+ORGANIZER;CN="Ontario Chamber of Commerce (ChamberMaster)":mailto:noreply@
+ chamber-events-harvester.invalid
+URL:https://ontarioca.chambermaster.com/events/details/ribbon-cutting-heal
+ ing-hands-five-year-anniversary-5990
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:ABAIE Monthly Board of Directors Meeting
 DTSTART;TZID=America/Los_Angeles:20261208T180000
 DTEND;TZID=America/Los_Angeles:20261208T190000
-DTSTAMP:20261130T215418Z
+DTSTAMP:20261202T062906Z
 UID:3f6fdd6ba82c6f1c941443fe5b263b98fddef80e@chamber-events-harvester
 CATEGORIES:American Business Association - Inland Empire (ABAIE)
 DESCRIPTION:Organized by: American Business Association - Inland Empire (A
@@ -350,10 +159,52 @@ ORGANIZER;CN="American Business Association - Inland Empire (ABAIE)":mailt
 URL:https://abaie.org/event-6811590
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Pancakes and Politics-Save the Date
+DTSTART;TZID=America/Los_Angeles:20261209T073000
+DTEND;TZID=America/Los_Angeles:20261209T093000
+DTSTAMP:20261202T062906Z
+UID:f1268c6825a69ea4286fcaf6427d4508ef7f92dd@chamber-events-harvester
+CATEGORIES:Ontario Chamber of Commerce (ChamberMaster)
+DESCRIPTION:Organized by: Ontario Chamber of Commerce (ChamberMaster)
+LOCATION:Double Tree Hotel 222 N. Vineyard Ave. Ontario\, CA
+ORGANIZER;CN="Ontario Chamber of Commerce (ChamberMaster)":mailto:noreply@
+ chamber-events-harvester.invalid
+URL:https://ontarioca.chambermaster.com/events/details/pancakes-and-politi
+ cs-save-the-date-5986
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chamber Networking Lunch-Jakes Roadhouse
+DTSTART;TZID=America/Los_Angeles:20261209T120000
+DTEND;TZID=America/Los_Angeles:20261209T133000
+DTSTAMP:20261202T062906Z
+UID:6cfd6a7a991e1502d178f483b4c850526d2e0e23@chamber-events-harvester
+CATEGORIES:Monrovia Chamber of Commerce
+DESCRIPTION:Organized by: Monrovia Chamber of Commerce
+LOCATION:Jakes Roadhouse 622 S. Myrtle Ave. Monrovia\, CA 91016
+ORGANIZER;CN="Monrovia Chamber of Commerce":mailto:noreply@chamber-events-
+ harvester.invalid
+URL:https://www.monroviacc.com/events/details/chamber-networking-lunch-jak
+ es-roadhouse-12-09-2026-3346
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Executive Board Meeting
+DTSTART;TZID=America/Los_Angeles:20261214T160000
+DTEND;TZID=America/Los_Angeles:20261214T163000
+DTSTAMP:20261202T062906Z
+UID:53e79f8a69bf0f1d698a35519f1542a814d0a4bd@chamber-events-harvester
+CATEGORIES:Monrovia Chamber of Commerce
+DESCRIPTION:Organized by: Monrovia Chamber of Commerce
+LOCATION:Zoom
+ORGANIZER;CN="Monrovia Chamber of Commerce":mailto:noreply@chamber-events-
+ harvester.invalid
+URL:https://www.monroviacc.com/events/details/executive-board-meeting-12-2
+ 1-2026-3479
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Coffee Business Brewing - Ontario
 DTSTART;TZID=America/Los_Angeles:20261215T100000
 DTEND;TZID=America/Los_Angeles:20261215T110000
-DTSTAMP:20261130T215418Z
+DTSTAMP:20261202T062906Z
 UID:bcdfdbda7e818c97b425588e0916b49504a5ab08@chamber-events-harvester
 CATEGORIES:American Business Association - Inland Empire (ABAIE)
 DESCRIPTION:Organized by: American Business Association - Inland Empire (A
@@ -364,10 +215,37 @@ ORGANIZER;CN="American Business Association - Inland Empire (ABAIE)":mailt
 URL:https://abaie.org/event-6920454
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Ribbon Cutting- Autism Spectrum Therapies
+DTSTART;TZID=America/Los_Angeles:20261215T113000
+DTEND;TZID=America/Los_Angeles:20261215T130000
+DTSTAMP:20261202T062906Z
+UID:ccfc99c153f9f95e1e4154106ab113ce0dc503d0@chamber-events-harvester
+CATEGORIES:Ontario Chamber of Commerce (ChamberMaster)
+DESCRIPTION:Organized by: Ontario Chamber of Commerce (ChamberMaster)
+ORGANIZER;CN="Ontario Chamber of Commerce (ChamberMaster)":mailto:noreply@
+ chamber-events-harvester.invalid
+URL:https://ontarioca.chambermaster.com/events/details/ribbon-cutting-auti
+ sm-spectrum-therapies-5989
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Board of Directors Monthly Meeting
+DTSTART;TZID=America/Los_Angeles:20261216T120000
+DTEND;TZID=America/Los_Angeles:20261216T133000
+DTSTAMP:20261202T062906Z
+UID:6b39e9aae2b2adc548e86ece18255af050e04b5c@chamber-events-harvester
+CATEGORIES:Monrovia Chamber of Commerce
+DESCRIPTION:Organized by: Monrovia Chamber of Commerce
+LOCATION:Monrovia Chamber Office 620 S. Myrtle Ave.\, Monrovia\, CA 91016
+ORGANIZER;CN="Monrovia Chamber of Commerce":mailto:noreply@chamber-events-
+ harvester.invalid
+URL:https://www.monroviacc.com/events/details/board-of-directors-monthly-m
+ eeting-12-30-2026-3321
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Mission Matters Holiday Party
 DTSTART;TZID=America/Los_Angeles:20261217T180000
 DTEND;TZID=America/Los_Angeles:20261217T210000
-DTSTAMP:20261130T215418Z
+DTSTAMP:20261202T062906Z
 UID:06b8dd7d2f6fa21a1b6943be99ddf5915cd75482@chamber-events-harvester
 CATEGORIES:Mission Matters
 DESCRIPTION:Organized by: Mission Matters Calendar
@@ -380,7 +258,7 @@ BEGIN:VEVENT
 SUMMARY:Mission Matters: Wellness Elevated Dialogue
 DTSTART;TZID=America/Los_Angeles:20261217T180000
 DTEND;TZID=America/Los_Angeles:20261217T203000
-DTSTAMP:20261130T215418Z
+DTSTAMP:20261202T062906Z
 UID:648761121369d38d15900fd16803e5da7ee9a05d@chamber-events-harvester
 CATEGORIES:Mission Matters
 DESCRIPTION:Organized by: Mission Matters Calendar
@@ -390,10 +268,25 @@ ORGANIZER;CN="Mission Matters Calendar":mailto:noreply@chamber-events-harv
 URL:https://luma.com/jqk6lcph
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Board Meeting
+DTSTART;TZID=America/Los_Angeles:20261223T160000
+DTEND;TZID=America/Los_Angeles:20261223T170000
+DTSTAMP:20261202T062906Z
+UID:27874865e7b435ff82a49c61db0ddda9cb0c7cd3@chamber-events-harvester
+CATEGORIES:Ontario Chamber of Commerce (ChamberMaster)
+DESCRIPTION:Organized by: Ontario Chamber of Commerce (ChamberMaster)
+LOCATION:Greater Ontario Business Council 3200 Inland Empire Blvd #130 Ont
+ ario\, CA. 91764
+ORGANIZER;CN="Ontario Chamber of Commerce (ChamberMaster)":mailto:noreply@
+ chamber-events-harvester.invalid
+URL:https://ontarioca.chambermaster.com/events/details/board-meeting-12-23
+ -2026-5520
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Mission Matters: Wellness Elevated Dialogue
 DTSTART;TZID=America/Los_Angeles:20270107T180000
 DTEND;TZID=America/Los_Angeles:20270107T203000
-DTSTAMP:20261130T215418Z
+DTSTAMP:20261202T062906Z
 UID:6947313aa4832d42db2d97589d4f8749b6a2a701@chamber-events-harvester
 CATEGORIES:Mission Matters
 DESCRIPTION:Organized by: Mission Matters Calendar
@@ -407,7 +300,7 @@ SUMMARY:Mission Matters x Helios & Partners Present: Future Legacies Serie
  s: Beauty & Wellness Dialogue
 DTSTART;TZID=America/Los_Angeles:20270114T170000
 DTEND;TZID=America/Los_Angeles:20270114T200000
-DTSTAMP:20261130T215418Z
+DTSTAMP:20261202T062906Z
 UID:6ae8b4d5e01259db030f13f966b13110db37b5fd@chamber-events-harvester
 CATEGORIES:Mission Matters
 DESCRIPTION:Organized by: Mission Matters Calendar
@@ -420,7 +313,7 @@ BEGIN:VEVENT
 SUMMARY:ABAIE - Evening of Distinction
 DTSTART;TZID=America/Los_Angeles:20270121T173000
 DTEND;TZID=America/Los_Angeles:20270121T203000
-DTSTAMP:20261130T215418Z
+DTSTAMP:20261202T062906Z
 UID:13becf403d7e0f5895eb122266a35841f4240a17@chamber-events-harvester
 CATEGORIES:American Business Association - Inland Empire (ABAIE)
 DESCRIPTION:Organized by: American Business Association - Inland Empire (A
@@ -434,7 +327,7 @@ BEGIN:VEVENT
 SUMMARY:Mission Matters: Wellness Elevated Dialogue
 DTSTART;TZID=America/Los_Angeles:20270209T180000
 DTEND;TZID=America/Los_Angeles:20270209T203000
-DTSTAMP:20261130T215418Z
+DTSTAMP:20261202T062906Z
 UID:bf41e5204fa4515b3f6a951184b5440fe75b5aad@chamber-events-harvester
 CATEGORIES:Mission Matters
 DESCRIPTION:Organized by: Mission Matters Calendar
@@ -448,7 +341,7 @@ SUMMARY:Mission Matters x Helios & Partners Present: Future Legacies Serie
  s: Beauty & Wellness Dialogue
 DTSTART;TZID=America/Los_Angeles:20270210T170000
 DTEND;TZID=America/Los_Angeles:20270210T200000
-DTSTAMP:20261130T215418Z
+DTSTAMP:20261202T062906Z
 UID:91a5630d2d9b5c3491d3b2157128b7b0d73da9ea@chamber-events-harvester
 CATEGORIES:Mission Matters
 DESCRIPTION:Organized by: Mission Matters Calendar
@@ -461,7 +354,7 @@ BEGIN:VEVENT
 SUMMARY:JHBC Career & Internship Fair
 DTSTART;TZID=America/Los_Angeles:20270302T120000
 DTEND;TZID=America/Los_Angeles:20270302T150000
-DTSTAMP:20261130T215418Z
+DTSTAMP:20261202T062906Z
 UID:f2e3811a2df57e13709a891e05162468e04621bf@chamber-events-harvester
 CATEGORIES:American Business Association - Inland Empire (ABAIE)
 DESCRIPTION:Organized by: American Business Association - Inland Empire (A
@@ -475,7 +368,7 @@ BEGIN:VEVENT
 SUMMARY:Mission Matters 2nd Annual PodCon - Podcast Conference
 DTSTART;TZID=America/Los_Angeles:20270316T090000
 DTEND;TZID=America/Los_Angeles:20270316T180000
-DTSTAMP:20261130T215418Z
+DTSTAMP:20261202T062906Z
 UID:f98e8af5c292cc6a31866d377f198fe7f8fcadf6@chamber-events-harvester
 CATEGORIES:Mission Matters
 DESCRIPTION:Organized by: Mission Matters Calendar
