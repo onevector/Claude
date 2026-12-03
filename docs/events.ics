@@ -7,24 +7,10 @@ X-PUBLISHED-TTL:PT12H
 X-WR-CALNAME:SGV & Inland Empire Chamber Events
 X-WR-TIMEZONE:America/Los_Angeles
 BEGIN:VEVENT
-SUMMARY:Ontario City Council
-DTSTART;TZID=America/Los_Angeles:20261201T183000
-DTEND;TZID=America/Los_Angeles:20261201T200000
-DTSTAMP:20261202T062906Z
-UID:b0fba7e47ed1e29995f8704e2140b8d9b9167629@chamber-events-harvester
-CATEGORIES:Ontario Chamber of Commerce (ChamberMaster)
-DESCRIPTION:Organized by: Ontario Chamber of Commerce (ChamberMaster)
-LOCATION:City Council Chamber 303 East B Street Ontario\, CA United States
-ORGANIZER;CN="Ontario Chamber of Commerce (ChamberMaster)":mailto:noreply@
- chamber-events-harvester.invalid
-URL:https://ontarioca.chambermaster.com/events/details/ontario-city-counci
- l-12-01-2026-5393
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Ambassador Committee Meeting
 DTSTART;TZID=America/Los_Angeles:20261202T080000
 DTEND;TZID=America/Los_Angeles:20261202T090000
-DTSTAMP:20261202T062906Z
+DTSTAMP:20261203T105622Z
 UID:bb9e48ea4e34cdce3b77eef207d5f3d2229b8c74@chamber-events-harvester
 CATEGORIES:Monrovia Chamber of Commerce
 DESCRIPTION:Organized by: Monrovia Chamber of Commerce
@@ -35,51 +21,10 @@ URL:https://www.monroviacc.com/events/details/ambassador-committee-meeting
  -12-02-2026-3309
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Mission Matters & Excite Capital Alternative Investing Roundtable 
- Dinner
-DTSTART;TZID=America/Los_Angeles:20261202T160000
-DTEND;TZID=America/Los_Angeles:20261202T190000
-DTSTAMP:20261202T062906Z
-UID:667c535fee1df30decda609c41f5a3b632f53e22@chamber-events-harvester
-CATEGORIES:Mission Matters
-DESCRIPTION:Organized by: Mission Matters Calendar
-LOCATION:Miami\, FL - Miami\, Florida
-ORGANIZER;CN="Mission Matters Calendar":mailto:noreply@chamber-events-harv
- ester.invalid
-URL:https://luma.com/ezwjgb9m
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Mission Matters & Excite Capital Alternative Investing Roundtable 
- Dinner
-DTSTART;TZID=America/Los_Angeles:20261202T160000
-DTEND;TZID=America/Los_Angeles:20261202T190000
-DTSTAMP:20261202T062906Z
-UID:667c535fee1df30decda609c41f5a3b632f53e22@chamber-events-harvester
-CATEGORIES:Mission Matters
-DESCRIPTION:Organized by: Mission Matters Calendar
-LOCATION:Miami\, FL - Miami\, Florida
-ORGANIZER;CN="Mission Matters Calendar":mailto:noreply@chamber-events-harv
- ester.invalid
-URL:https://luma.com/a492gc9m
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:CHEERS TO THE YEAR
-DTSTART;TZID=America/Los_Angeles:20261202T173000
-DTEND;TZID=America/Los_Angeles:20261202T200000
-DTSTAMP:20261202T062906Z
-UID:cc7d94b5f67670f699a3bd38006e32723e00326a@chamber-events-harvester
-CATEGORIES:Inland Empire Chamber of Commerce
-DESCRIPTION:Organized by: Inland Empire Chamber of Commerce
-LOCATION:Hilton Garden Inn Fontana
-ORGANIZER;CN="Inland Empire Chamber of Commerce":mailto:noreply@chamber-ev
- ents-harvester.invalid
-URL:https://iercc.glueup.com/event/197210
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Coffee Social-Courtyard by Marriott
 DTSTART;TZID=America/Los_Angeles:20261203T083000
 DTEND;TZID=America/Los_Angeles:20261203T100000
-DTSTAMP:20261202T062906Z
+DTSTAMP:20261203T105622Z
 UID:781a7c5d0b24aabe1a5d3539f2d4aec35899a355@chamber-events-harvester
 CATEGORIES:Monrovia Chamber of Commerce
 DESCRIPTION:Organized by: Monrovia Chamber of Commerce
@@ -93,7 +38,7 @@ BEGIN:VEVENT
 SUMMARY:Monrovia Old Town Holiday Parade
 DTSTART;TZID=America/Los_Angeles:20261203T190000
 DTEND;TZID=America/Los_Angeles:20261203T213000
-DTSTAMP:20261202T062906Z
+DTSTAMP:20261203T105622Z
 UID:25ef81dc64a8523646cb2543c47512556d0f8ee3@chamber-events-harvester
 CATEGORIES:Monrovia Chamber of Commerce
 DESCRIPTION:Organized by: Monrovia Chamber of Commerce
@@ -107,7 +52,7 @@ BEGIN:VEVENT
 SUMMARY:Chamber Ribbon Cutting-Rooted Psychiatry & Wellness
 DTSTART;TZID=America/Los_Angeles:20261207T163000
 DTEND;TZID=America/Los_Angeles:20261207T173000
-DTSTAMP:20261202T062906Z
+DTSTAMP:20261203T105622Z
 UID:0875f8432e2b13a0f84b2724cd0df2851149ebaf@chamber-events-harvester
 CATEGORIES:Monrovia Chamber of Commerce
 DESCRIPTION:Organized by: Monrovia Chamber of Commerce
@@ -121,7 +66,7 @@ BEGIN:VEVENT
 SUMMARY:Government Affairs Meeting
 DTSTART;TZID=America/Los_Angeles:20261208T080000
 DTEND;TZID=America/Los_Angeles:20261208T090000
-DTSTAMP:20261202T062906Z
+DTSTAMP:20261203T105622Z
 UID:66b648de9a18796436fc7c2a8f103ebf0c354649@chamber-events-harvester
 CATEGORIES:Monrovia Chamber of Commerce
 DESCRIPTION:Organized by: Monrovia Chamber of Commerce
@@ -132,23 +77,10 @@ URL:https://www.monroviacc.com/events/details/government-affairs-meeting-1
  2-08-2026-2694
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ribbon Cutting- Healing Hands & Five-Year Anniversary!
-DTSTART;TZID=America/Los_Angeles:20261208T130000
-DTEND;TZID=America/Los_Angeles:20261208T140000
-DTSTAMP:20261202T062906Z
-UID:93617b26051e263abe3a38f1808082049135e1af@chamber-events-harvester
-CATEGORIES:Ontario Chamber of Commerce (ChamberMaster)
-DESCRIPTION:Organized by: Ontario Chamber of Commerce (ChamberMaster)
-ORGANIZER;CN="Ontario Chamber of Commerce (ChamberMaster)":mailto:noreply@
- chamber-events-harvester.invalid
-URL:https://ontarioca.chambermaster.com/events/details/ribbon-cutting-heal
- ing-hands-five-year-anniversary-5990
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:ABAIE Monthly Board of Directors Meeting
 DTSTART;TZID=America/Los_Angeles:20261208T180000
 DTEND;TZID=America/Los_Angeles:20261208T190000
-DTSTAMP:20261202T062906Z
+DTSTAMP:20261203T105622Z
 UID:3f6fdd6ba82c6f1c941443fe5b263b98fddef80e@chamber-events-harvester
 CATEGORIES:American Business Association - Inland Empire (ABAIE)
 DESCRIPTION:Organized by: American Business Association - Inland Empire (A
@@ -159,24 +91,10 @@ ORGANIZER;CN="American Business Association - Inland Empire (ABAIE)":mailt
 URL:https://abaie.org/event-6811590
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Pancakes and Politics-Save the Date
-DTSTART;TZID=America/Los_Angeles:20261209T073000
-DTEND;TZID=America/Los_Angeles:20261209T093000
-DTSTAMP:20261202T062906Z
-UID:f1268c6825a69ea4286fcaf6427d4508ef7f92dd@chamber-events-harvester
-CATEGORIES:Ontario Chamber of Commerce (ChamberMaster)
-DESCRIPTION:Organized by: Ontario Chamber of Commerce (ChamberMaster)
-LOCATION:Double Tree Hotel 222 N. Vineyard Ave. Ontario\, CA
-ORGANIZER;CN="Ontario Chamber of Commerce (ChamberMaster)":mailto:noreply@
- chamber-events-harvester.invalid
-URL:https://ontarioca.chambermaster.com/events/details/pancakes-and-politi
- cs-save-the-date-5986
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Chamber Networking Lunch-Jakes Roadhouse
 DTSTART;TZID=America/Los_Angeles:20261209T120000
 DTEND;TZID=America/Los_Angeles:20261209T133000
-DTSTAMP:20261202T062906Z
+DTSTAMP:20261203T105622Z
 UID:6cfd6a7a991e1502d178f483b4c850526d2e0e23@chamber-events-harvester
 CATEGORIES:Monrovia Chamber of Commerce
 DESCRIPTION:Organized by: Monrovia Chamber of Commerce
@@ -190,7 +108,7 @@ BEGIN:VEVENT
 SUMMARY:Executive Board Meeting
 DTSTART;TZID=America/Los_Angeles:20261214T160000
 DTEND;TZID=America/Los_Angeles:20261214T163000
-DTSTAMP:20261202T062906Z
+DTSTAMP:20261203T105622Z
 UID:53e79f8a69bf0f1d698a35519f1542a814d0a4bd@chamber-events-harvester
 CATEGORIES:Monrovia Chamber of Commerce
 DESCRIPTION:Organized by: Monrovia Chamber of Commerce
@@ -204,7 +122,7 @@ BEGIN:VEVENT
 SUMMARY:Coffee Business Brewing - Ontario
 DTSTART;TZID=America/Los_Angeles:20261215T100000
 DTEND;TZID=America/Los_Angeles:20261215T110000
-DTSTAMP:20261202T062906Z
+DTSTAMP:20261203T105622Z
 UID:bcdfdbda7e818c97b425588e0916b49504a5ab08@chamber-events-harvester
 CATEGORIES:American Business Association - Inland Empire (ABAIE)
 DESCRIPTION:Organized by: American Business Association - Inland Empire (A
@@ -215,23 +133,10 @@ ORGANIZER;CN="American Business Association - Inland Empire (ABAIE)":mailt
 URL:https://abaie.org/event-6920454
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ribbon Cutting- Autism Spectrum Therapies
-DTSTART;TZID=America/Los_Angeles:20261215T113000
-DTEND;TZID=America/Los_Angeles:20261215T130000
-DTSTAMP:20261202T062906Z
-UID:ccfc99c153f9f95e1e4154106ab113ce0dc503d0@chamber-events-harvester
-CATEGORIES:Ontario Chamber of Commerce (ChamberMaster)
-DESCRIPTION:Organized by: Ontario Chamber of Commerce (ChamberMaster)
-ORGANIZER;CN="Ontario Chamber of Commerce (ChamberMaster)":mailto:noreply@
- chamber-events-harvester.invalid
-URL:https://ontarioca.chambermaster.com/events/details/ribbon-cutting-auti
- sm-spectrum-therapies-5989
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Board of Directors Monthly Meeting
 DTSTART;TZID=America/Los_Angeles:20261216T120000
 DTEND;TZID=America/Los_Angeles:20261216T133000
-DTSTAMP:20261202T062906Z
+DTSTAMP:20261203T105622Z
 UID:6b39e9aae2b2adc548e86ece18255af050e04b5c@chamber-events-harvester
 CATEGORIES:Monrovia Chamber of Commerce
 DESCRIPTION:Organized by: Monrovia Chamber of Commerce
@@ -242,23 +147,10 @@ URL:https://www.monroviacc.com/events/details/board-of-directors-monthly-m
  eeting-12-30-2026-3321
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Mission Matters Holiday Party
-DTSTART;TZID=America/Los_Angeles:20261217T180000
-DTEND;TZID=America/Los_Angeles:20261217T210000
-DTSTAMP:20261202T062906Z
-UID:06b8dd7d2f6fa21a1b6943be99ddf5915cd75482@chamber-events-harvester
-CATEGORIES:Mission Matters
-DESCRIPTION:Organized by: Mission Matters Calendar
-LOCATION:Beverly Hills\, California - Beverly Hills\, California
-ORGANIZER;CN="Mission Matters Calendar":mailto:noreply@chamber-events-harv
- ester.invalid
-URL:https://luma.com/tf081xg5
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Mission Matters: Wellness Elevated Dialogue
 DTSTART;TZID=America/Los_Angeles:20261217T180000
 DTEND;TZID=America/Los_Angeles:20261217T203000
-DTSTAMP:20261202T062906Z
+DTSTAMP:20261203T105622Z
 UID:648761121369d38d15900fd16803e5da7ee9a05d@chamber-events-harvester
 CATEGORIES:Mission Matters
 DESCRIPTION:Organized by: Mission Matters Calendar
@@ -268,25 +160,10 @@ ORGANIZER;CN="Mission Matters Calendar":mailto:noreply@chamber-events-harv
 URL:https://luma.com/jqk6lcph
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Board Meeting
-DTSTART;TZID=America/Los_Angeles:20261223T160000
-DTEND;TZID=America/Los_Angeles:20261223T170000
-DTSTAMP:20261202T062906Z
-UID:27874865e7b435ff82a49c61db0ddda9cb0c7cd3@chamber-events-harvester
-CATEGORIES:Ontario Chamber of Commerce (ChamberMaster)
-DESCRIPTION:Organized by: Ontario Chamber of Commerce (ChamberMaster)
-LOCATION:Greater Ontario Business Council 3200 Inland Empire Blvd #130 Ont
- ario\, CA. 91764
-ORGANIZER;CN="Ontario Chamber of Commerce (ChamberMaster)":mailto:noreply@
- chamber-events-harvester.invalid
-URL:https://ontarioca.chambermaster.com/events/details/board-meeting-12-23
- -2026-5520
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Mission Matters: Wellness Elevated Dialogue
 DTSTART;TZID=America/Los_Angeles:20270107T180000
 DTEND;TZID=America/Los_Angeles:20270107T203000
-DTSTAMP:20261202T062906Z
+DTSTAMP:20261203T105622Z
 UID:6947313aa4832d42db2d97589d4f8749b6a2a701@chamber-events-harvester
 CATEGORIES:Mission Matters
 DESCRIPTION:Organized by: Mission Matters Calendar
@@ -300,7 +177,7 @@ SUMMARY:Mission Matters x Helios & Partners Present: Future Legacies Serie
  s: Beauty & Wellness Dialogue
 DTSTART;TZID=America/Los_Angeles:20270114T170000
 DTEND;TZID=America/Los_Angeles:20270114T200000
-DTSTAMP:20261202T062906Z
+DTSTAMP:20261203T105622Z
 UID:6ae8b4d5e01259db030f13f966b13110db37b5fd@chamber-events-harvester
 CATEGORIES:Mission Matters
 DESCRIPTION:Organized by: Mission Matters Calendar
@@ -313,7 +190,7 @@ BEGIN:VEVENT
 SUMMARY:ABAIE - Evening of Distinction
 DTSTART;TZID=America/Los_Angeles:20270121T173000
 DTEND;TZID=America/Los_Angeles:20270121T203000
-DTSTAMP:20261202T062906Z
+DTSTAMP:20261203T105622Z
 UID:13becf403d7e0f5895eb122266a35841f4240a17@chamber-events-harvester
 CATEGORIES:American Business Association - Inland Empire (ABAIE)
 DESCRIPTION:Organized by: American Business Association - Inland Empire (A
@@ -327,7 +204,7 @@ BEGIN:VEVENT
 SUMMARY:Mission Matters: Wellness Elevated Dialogue
 DTSTART;TZID=America/Los_Angeles:20270209T180000
 DTEND;TZID=America/Los_Angeles:20270209T203000
-DTSTAMP:20261202T062906Z
+DTSTAMP:20261203T105622Z
 UID:bf41e5204fa4515b3f6a951184b5440fe75b5aad@chamber-events-harvester
 CATEGORIES:Mission Matters
 DESCRIPTION:Organized by: Mission Matters Calendar
@@ -341,7 +218,7 @@ SUMMARY:Mission Matters x Helios & Partners Present: Future Legacies Serie
  s: Beauty & Wellness Dialogue
 DTSTART;TZID=America/Los_Angeles:20270210T170000
 DTEND;TZID=America/Los_Angeles:20270210T200000
-DTSTAMP:20261202T062906Z
+DTSTAMP:20261203T105622Z
 UID:91a5630d2d9b5c3491d3b2157128b7b0d73da9ea@chamber-events-harvester
 CATEGORIES:Mission Matters
 DESCRIPTION:Organized by: Mission Matters Calendar
@@ -354,7 +231,7 @@ BEGIN:VEVENT
 SUMMARY:JHBC Career & Internship Fair
 DTSTART;TZID=America/Los_Angeles:20270302T120000
 DTEND;TZID=America/Los_Angeles:20270302T150000
-DTSTAMP:20261202T062906Z
+DTSTAMP:20261203T105622Z
 UID:f2e3811a2df57e13709a891e05162468e04621bf@chamber-events-harvester
 CATEGORIES:American Business Association - Inland Empire (ABAIE)
 DESCRIPTION:Organized by: American Business Association - Inland Empire (A
@@ -368,7 +245,7 @@ BEGIN:VEVENT
 SUMMARY:Mission Matters 2nd Annual PodCon - Podcast Conference
 DTSTART;TZID=America/Los_Angeles:20270316T090000
 DTEND;TZID=America/Los_Angeles:20270316T180000
-DTSTAMP:20261202T062906Z
+DTSTAMP:20261203T105622Z
 UID:f98e8af5c292cc6a31866d377f198fe7f8fcadf6@chamber-events-harvester
 CATEGORIES:Mission Matters
 DESCRIPTION:Organized by: Mission Matters Calendar
