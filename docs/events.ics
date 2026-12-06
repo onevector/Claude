@@ -10,7 +10,7 @@ BEGIN:VEVENT
 SUMMARY:Ambassador Committee Meeting
 DTSTART;TZID=America/Los_Angeles:20261202T080000
 DTEND;TZID=America/Los_Angeles:20261202T090000
-DTSTAMP:20261205T174202Z
+DTSTAMP:20261206T173729Z
 UID:bb9e48ea4e34cdce3b77eef207d5f3d2229b8c74@chamber-events-harvester
 CATEGORIES:Monrovia Chamber of Commerce
 DESCRIPTION:Organized by: Monrovia Chamber of Commerce
@@ -24,7 +24,7 @@ BEGIN:VEVENT
 SUMMARY:Coffee Social-Courtyard by Marriott
 DTSTART;TZID=America/Los_Angeles:20261203T083000
 DTEND;TZID=America/Los_Angeles:20261203T100000
-DTSTAMP:20261205T174202Z
+DTSTAMP:20261206T173729Z
 UID:781a7c5d0b24aabe1a5d3539f2d4aec35899a355@chamber-events-harvester
 CATEGORIES:Monrovia Chamber of Commerce
 DESCRIPTION:Organized by: Monrovia Chamber of Commerce
@@ -38,7 +38,7 @@ BEGIN:VEVENT
 SUMMARY:Monrovia Old Town Holiday Parade
 DTSTART;TZID=America/Los_Angeles:20261203T190000
 DTEND;TZID=America/Los_Angeles:20261203T213000
-DTSTAMP:20261205T174202Z
+DTSTAMP:20261206T173729Z
 UID:25ef81dc64a8523646cb2543c47512556d0f8ee3@chamber-events-harvester
 CATEGORIES:Monrovia Chamber of Commerce
 DESCRIPTION:Organized by: Monrovia Chamber of Commerce
@@ -52,7 +52,7 @@ BEGIN:VEVENT
 SUMMARY:Chamber Ribbon Cutting-Rooted Psychiatry & Wellness
 DTSTART;TZID=America/Los_Angeles:20261207T163000
 DTEND;TZID=America/Los_Angeles:20261207T173000
-DTSTAMP:20261205T174202Z
+DTSTAMP:20261206T173729Z
 UID:0875f8432e2b13a0f84b2724cd0df2851149ebaf@chamber-events-harvester
 CATEGORIES:Monrovia Chamber of Commerce
 DESCRIPTION:Organized by: Monrovia Chamber of Commerce
@@ -66,7 +66,7 @@ BEGIN:VEVENT
 SUMMARY:ABAIE Monthly Board of Directors Meeting
 DTSTART;TZID=America/Los_Angeles:20261208T180000
 DTEND;TZID=America/Los_Angeles:20261208T190000
-DTSTAMP:20261205T174202Z
+DTSTAMP:20261206T173729Z
 UID:3f6fdd6ba82c6f1c941443fe5b263b98fddef80e@chamber-events-harvester
 CATEGORIES:American Business Association - Inland Empire (ABAIE)
 DESCRIPTION:Organized by: American Business Association - Inland Empire (A
@@ -80,7 +80,7 @@ BEGIN:VEVENT
 SUMMARY:Chamber Networking Lunch-Jakes Roadhouse
 DTSTART;TZID=America/Los_Angeles:20261209T120000
 DTEND;TZID=America/Los_Angeles:20261209T133000
-DTSTAMP:20261205T174202Z
+DTSTAMP:20261206T173729Z
 UID:6cfd6a7a991e1502d178f483b4c850526d2e0e23@chamber-events-harvester
 CATEGORIES:Monrovia Chamber of Commerce
 DESCRIPTION:Organized by: Monrovia Chamber of Commerce
@@ -94,7 +94,7 @@ BEGIN:VEVENT
 SUMMARY:Executive Board Meeting
 DTSTART;TZID=America/Los_Angeles:20261214T160000
 DTEND;TZID=America/Los_Angeles:20261214T163000
-DTSTAMP:20261205T174202Z
+DTSTAMP:20261206T173729Z
 UID:53e79f8a69bf0f1d698a35519f1542a814d0a4bd@chamber-events-harvester
 CATEGORIES:Monrovia Chamber of Commerce
 DESCRIPTION:Organized by: Monrovia Chamber of Commerce
@@ -108,7 +108,7 @@ BEGIN:VEVENT
 SUMMARY:Coffee Business Brewing - Ontario
 DTSTART;TZID=America/Los_Angeles:20261215T100000
 DTEND;TZID=America/Los_Angeles:20261215T110000
-DTSTAMP:20261205T174202Z
+DTSTAMP:20261206T173729Z
 UID:bcdfdbda7e818c97b425588e0916b49504a5ab08@chamber-events-harvester
 CATEGORIES:American Business Association - Inland Empire (ABAIE)
 DESCRIPTION:Organized by: American Business Association - Inland Empire (A
@@ -122,7 +122,7 @@ BEGIN:VEVENT
 SUMMARY:Board of Directors Monthly Meeting
 DTSTART;TZID=America/Los_Angeles:20261216T120000
 DTEND;TZID=America/Los_Angeles:20261216T133000
-DTSTAMP:20261205T174202Z
+DTSTAMP:20261206T173729Z
 UID:6b39e9aae2b2adc548e86ece18255af050e04b5c@chamber-events-harvester
 CATEGORIES:Monrovia Chamber of Commerce
 DESCRIPTION:Organized by: Monrovia Chamber of Commerce
@@ -136,7 +136,7 @@ BEGIN:VEVENT
 SUMMARY:Mission Matters: Wellness Elevated Dialogue
 DTSTART;TZID=America/Los_Angeles:20261217T180000
 DTEND;TZID=America/Los_Angeles:20261217T203000
-DTSTAMP:20261205T174202Z
+DTSTAMP:20261206T173729Z
 UID:648761121369d38d15900fd16803e5da7ee9a05d@chamber-events-harvester
 CATEGORIES:Mission Matters
 DESCRIPTION:Organized by: Mission Matters Calendar
@@ -149,7 +149,7 @@ BEGIN:VEVENT
 SUMMARY:Mission Matters: Wellness Elevated Dialogue
 DTSTART;TZID=America/Los_Angeles:20270107T180000
 DTEND;TZID=America/Los_Angeles:20270107T203000
-DTSTAMP:20261205T174202Z
+DTSTAMP:20261206T173729Z
 UID:6947313aa4832d42db2d97589d4f8749b6a2a701@chamber-events-harvester
 CATEGORIES:Mission Matters
 DESCRIPTION:Organized by: Mission Matters Calendar
@@ -163,7 +163,7 @@ SUMMARY:Mission Matters x Helios & Partners Present: Future Legacies Serie
  s: Beauty & Wellness Dialogue
 DTSTART;TZID=America/Los_Angeles:20270114T170000
 DTEND;TZID=America/Los_Angeles:20270114T200000
-DTSTAMP:20261205T174202Z
+DTSTAMP:20261206T173729Z
 UID:6ae8b4d5e01259db030f13f966b13110db37b5fd@chamber-events-harvester
 CATEGORIES:Mission Matters
 DESCRIPTION:Organized by: Mission Matters Calendar
@@ -176,7 +176,7 @@ BEGIN:VEVENT
 SUMMARY:Open the door to 2027 - ABAIE New Build Home Tour
 DTSTART;TZID=America/Los_Angeles:20270116T103000
 DTEND;TZID=America/Los_Angeles:20270116T130000
-DTSTAMP:20261205T174202Z
+DTSTAMP:20261206T173729Z
 UID:fd9a2dc39842c64583eda00f919ec35f9a51fe66@chamber-events-harvester
 CATEGORIES:American Business Association - Inland Empire (ABAIE)
 DESCRIPTION:Organized by: American Business Association - Inland Empire (A
@@ -190,7 +190,7 @@ BEGIN:VEVENT
 SUMMARY:ABAIE - Evening of Distinction
 DTSTART;TZID=America/Los_Angeles:20270121T173000
 DTEND;TZID=America/Los_Angeles:20270121T203000
-DTSTAMP:20261205T174202Z
+DTSTAMP:20261206T173729Z
 UID:13becf403d7e0f5895eb122266a35841f4240a17@chamber-events-harvester
 CATEGORIES:American Business Association - Inland Empire (ABAIE)
 DESCRIPTION:Organized by: American Business Association - Inland Empire (A
@@ -204,7 +204,7 @@ BEGIN:VEVENT
 SUMMARY:Mission Matters: Wellness Elevated Dialogue
 DTSTART;TZID=America/Los_Angeles:20270209T180000
 DTEND;TZID=America/Los_Angeles:20270209T203000
-DTSTAMP:20261205T174202Z
+DTSTAMP:20261206T173729Z
 UID:bf41e5204fa4515b3f6a951184b5440fe75b5aad@chamber-events-harvester
 CATEGORIES:Mission Matters
 DESCRIPTION:Organized by: Mission Matters Calendar
@@ -218,7 +218,7 @@ SUMMARY:Mission Matters x Helios & Partners Present: Future Legacies Serie
  s: Beauty & Wellness Dialogue
 DTSTART;TZID=America/Los_Angeles:20270210T170000
 DTEND;TZID=America/Los_Angeles:20270210T200000
-DTSTAMP:20261205T174202Z
+DTSTAMP:20261206T173729Z
 UID:91a5630d2d9b5c3491d3b2157128b7b0d73da9ea@chamber-events-harvester
 CATEGORIES:Mission Matters
 DESCRIPTION:Organized by: Mission Matters Calendar
@@ -231,7 +231,7 @@ BEGIN:VEVENT
 SUMMARY:JHBC Career & Internship Fair
 DTSTART;TZID=America/Los_Angeles:20270302T120000
 DTEND;TZID=America/Los_Angeles:20270302T150000
-DTSTAMP:20261205T174202Z
+DTSTAMP:20261206T173729Z
 UID:f2e3811a2df57e13709a891e05162468e04621bf@chamber-events-harvester
 CATEGORIES:American Business Association - Inland Empire (ABAIE)
 DESCRIPTION:Organized by: American Business Association - Inland Empire (A
@@ -245,7 +245,7 @@ BEGIN:VEVENT
 SUMMARY:Mission Matters 2nd Annual PodCon - Podcast Conference
 DTSTART;TZID=America/Los_Angeles:20270316T090000
 DTEND;TZID=America/Los_Angeles:20270316T180000
-DTSTAMP:20261205T174202Z
+DTSTAMP:20261206T173729Z
 UID:f98e8af5c292cc6a31866d377f198fe7f8fcadf6@chamber-events-harvester
 CATEGORIES:Mission Matters
 DESCRIPTION:Organized by: Mission Matters Calendar
