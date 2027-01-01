@@ -7,24 +7,10 @@ X-PUBLISHED-TTL:PT12H
 X-WR-CALNAME:SGV & Inland Empire Chamber Events
 X-WR-TIMEZONE:America/Los_Angeles
 BEGIN:VEVENT
-SUMMARY:He was just trying to get HOME!
-DTSTART;TZID=America/Los_Angeles:20261210T100000
-DTEND;TZID=America/Los_Angeles:20261210T110000
-DTSTAMP:20261231T165642Z
-UID:65ca97e8681ba70483e9aac0ab5d161571358aec@chamber-events-harvester
-CATEGORIES:American Business Association - Inland Empire (ABAIE)
-DESCRIPTION:Organized by: American Business Association - Inland Empire (A
- BAIE)
-LOCATION:GoFund.me/351405ce0
-ORGANIZER;CN="American Business Association - Inland Empire (ABAIE)":mailt
- o:noreply@chamber-events-harvester.invalid
-URL:https://abaie.org/event-6952386
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Mission Matters: Wellness Elevated Dialogue
 DTSTART;TZID=America/Los_Angeles:20270107T180000
 DTEND;TZID=America/Los_Angeles:20270107T203000
-DTSTAMP:20261231T165642Z
+DTSTAMP:20270101T170315Z
 UID:6947313aa4832d42db2d97589d4f8749b6a2a701@chamber-events-harvester
 CATEGORIES:Mission Matters
 DESCRIPTION:Organized by: Mission Matters Calendar
@@ -38,7 +24,7 @@ SUMMARY:Mission Matters x Helios & Partners Present: Future Legacies Serie
  s: Beauty & Wellness Dialogue
 DTSTART;TZID=America/Los_Angeles:20270114T170000
 DTEND;TZID=America/Los_Angeles:20270114T200000
-DTSTAMP:20261231T165642Z
+DTSTAMP:20270101T170315Z
 UID:6ae8b4d5e01259db030f13f966b13110db37b5fd@chamber-events-harvester
 CATEGORIES:Mission Matters
 DESCRIPTION:Organized by: Mission Matters Calendar
@@ -51,7 +37,7 @@ BEGIN:VEVENT
 SUMMARY:Open the door to 2027 - ABAIE New Build Home Tour
 DTSTART;TZID=America/Los_Angeles:20270116T103000
 DTEND;TZID=America/Los_Angeles:20270116T130000
-DTSTAMP:20261231T165642Z
+DTSTAMP:20270101T170315Z
 UID:fd9a2dc39842c64583eda00f919ec35f9a51fe66@chamber-events-harvester
 CATEGORIES:American Business Association - Inland Empire (ABAIE)
 DESCRIPTION:Organized by: American Business Association - Inland Empire (A
@@ -65,7 +51,7 @@ BEGIN:VEVENT
 SUMMARY:January Coffee Business Brewing
 DTSTART;TZID=America/Los_Angeles:20270119T100000
 DTEND;TZID=America/Los_Angeles:20270119T110000
-DTSTAMP:20261231T165642Z
+DTSTAMP:20270101T170315Z
 UID:6ed15b8f740310a52cdac5b8fdd48dc92035d043@chamber-events-harvester
 CATEGORIES:American Business Association - Inland Empire (ABAIE)
 DESCRIPTION:Organized by: American Business Association - Inland Empire (A
@@ -79,7 +65,7 @@ BEGIN:VEVENT
 SUMMARY:ABAIE - Evening of Distinction
 DTSTART;TZID=America/Los_Angeles:20270121T173000
 DTEND;TZID=America/Los_Angeles:20270121T203000
-DTSTAMP:20261231T165642Z
+DTSTAMP:20270101T170315Z
 UID:13becf403d7e0f5895eb122266a35841f4240a17@chamber-events-harvester
 CATEGORIES:American Business Association - Inland Empire (ABAIE)
 DESCRIPTION:Organized by: American Business Association - Inland Empire (A
@@ -93,7 +79,7 @@ BEGIN:VEVENT
 SUMMARY:2027 SHOWCASE BizExpo
 DTSTART;TZID=America/Los_Angeles:20270204T160000
 DTEND;TZID=America/Los_Angeles:20270204T190000
-DTSTAMP:20261231T165642Z
+DTSTAMP:20270101T170315Z
 UID:79602301b11ce37dc90885ae5eee07baf03b785a@chamber-events-harvester
 CATEGORIES:Inland Empire Chamber of Commerce
 DESCRIPTION:Organized by: Inland Empire Chamber of Commerce
@@ -106,7 +92,7 @@ BEGIN:VEVENT
 SUMMARY:Mission Matters: Wellness Elevated Dialogue
 DTSTART;TZID=America/Los_Angeles:20270209T180000
 DTEND;TZID=America/Los_Angeles:20270209T203000
-DTSTAMP:20261231T165642Z
+DTSTAMP:20270101T170315Z
 UID:bf41e5204fa4515b3f6a951184b5440fe75b5aad@chamber-events-harvester
 CATEGORIES:Mission Matters
 DESCRIPTION:Organized by: Mission Matters Calendar
@@ -120,7 +106,7 @@ SUMMARY:Mission Matters x Helios & Partners Present: Future Legacies Serie
  s: Beauty & Wellness Dialogue
 DTSTART;TZID=America/Los_Angeles:20270210T170000
 DTEND;TZID=America/Los_Angeles:20270210T200000
-DTSTAMP:20261231T165642Z
+DTSTAMP:20270101T170315Z
 UID:91a5630d2d9b5c3491d3b2157128b7b0d73da9ea@chamber-events-harvester
 CATEGORIES:Mission Matters
 DESCRIPTION:Organized by: Mission Matters Calendar
@@ -133,7 +119,7 @@ BEGIN:VEVENT
 SUMMARY:February ABAIE Coffee Business Brewing
 DTSTART;TZID=America/Los_Angeles:20270216T100000
 DTEND;TZID=America/Los_Angeles:20270216T110000
-DTSTAMP:20261231T165642Z
+DTSTAMP:20270101T170315Z
 UID:f7c339c5aa0f208ced194b86c7ba44fe081f43f8@chamber-events-harvester
 CATEGORIES:American Business Association - Inland Empire (ABAIE)
 DESCRIPTION:Organized by: American Business Association - Inland Empire (A
@@ -147,7 +133,7 @@ BEGIN:VEVENT
 SUMMARY:JHBC Career & Internship Fair
 DTSTART;TZID=America/Los_Angeles:20270302T120000
 DTEND;TZID=America/Los_Angeles:20270302T150000
-DTSTAMP:20261231T165642Z
+DTSTAMP:20270101T170315Z
 UID:f2e3811a2df57e13709a891e05162468e04621bf@chamber-events-harvester
 CATEGORIES:American Business Association - Inland Empire (ABAIE)
 DESCRIPTION:Organized by: American Business Association - Inland Empire (A
@@ -161,7 +147,7 @@ BEGIN:VEVENT
 SUMMARY:Mission Matters 2nd Annual PodCon - Podcast Conference
 DTSTART;TZID=America/Los_Angeles:20270316T090000
 DTEND;TZID=America/Los_Angeles:20270316T180000
-DTSTAMP:20261231T165642Z
+DTSTAMP:20270101T170315Z
 UID:f98e8af5c292cc6a31866d377f198fe7f8fcadf6@chamber-events-harvester
 CATEGORIES:Mission Matters
 DESCRIPTION:Organized by: Mission Matters Calendar
@@ -174,7 +160,7 @@ BEGIN:VEVENT
 SUMMARY:ABAIE March Coffee Business Brewing
 DTSTART;TZID=America/Los_Angeles:20270316T100000
 DTEND;TZID=America/Los_Angeles:20270316T110000
-DTSTAMP:20261231T165642Z
+DTSTAMP:20270101T170315Z
 UID:fe56f202e4abc953ebb649d3785e96b1426189c9@chamber-events-harvester
 CATEGORIES:American Business Association - Inland Empire (ABAIE)
 DESCRIPTION:Organized by: American Business Association - Inland Empire (A
@@ -188,7 +174,7 @@ BEGIN:VEVENT
 SUMMARY:ABAIE April Coffee Business Brewing
 DTSTART;TZID=America/Los_Angeles:20270420T100000
 DTEND;TZID=America/Los_Angeles:20270420T110000
-DTSTAMP:20261231T165642Z
+DTSTAMP:20270101T170315Z
 UID:e5658ff5840009ffe29223d57dc5b91eb3d5ed5b@chamber-events-harvester
 CATEGORIES:American Business Association - Inland Empire (ABAIE)
 DESCRIPTION:Organized by: American Business Association - Inland Empire (A
